@@ -1,3 +1,6 @@
+![GitHub](https://img.shields.io/github/license/leeydev/node-payment-gateway)
+![Version](https://img.shields.io/github/package-json/v/leeydev/node-payment-gateway)
+
 # node-payment-gateway
 
 Professional Payment Gateway built with Node.js.
